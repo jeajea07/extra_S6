@@ -1,0 +1,7 @@
+Sprint1: crud patient
+Sprint22: Pour la suite on souhaite attribuer un qr-code par patient tel que si on scane ces qrcode on a l'info du patient, on devrait developper un programme
+independant en dehors de l'application et du framework qui va prendre la liste des patient et verifier si chaque patient dispose d'un qr-code ou sinon ce programme va le generer
+automatiquement, ce programme peut être developper en php ou en autre language mais si possible en php. notre application devrait lire le qrcode via un lien cdn par exemple 
+https://localhost:8000/patients/[id]/qrcode/[id]-qrcode.jpg 
+le vrai repertoire par exemple /usr/local/cdn/patients/[id]/qrcode/[id]-qrcode.jpg  est configurer dans virtual host pour exposer un lien cdn,  
+Quand on le scan, un lien va s'affichert
